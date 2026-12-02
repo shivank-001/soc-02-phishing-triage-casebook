@@ -86,4 +86,4 @@ Windows 10 VM, Notepad, PowerShell, VirusTotal, Windows Defender
 
 ## Source
 
-Samples are from the public Phishing Pot collection by rf-peixoto. I did not write or modify them.
+Samples are from the public Phishing Pot collection. I did not write or modify them.
